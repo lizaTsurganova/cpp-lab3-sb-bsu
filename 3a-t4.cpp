@@ -7,7 +7,7 @@ int main()
     cout << "Enter the amount of integers to sum = ";
     cin >> k;
 
-    if (k > 0) 
+    if (k > 0)
     {
         do {
             cout << "Enter integer nr. " << i << ": ";
@@ -20,4 +20,3 @@ int main()
     cout << "The total sum of " << k << " integers is: " << sum_k;
     return 0;
 }
-
